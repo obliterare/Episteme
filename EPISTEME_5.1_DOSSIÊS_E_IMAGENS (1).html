@@ -1,11 +1,7 @@
 
 
 <html lang="pt-BR">
-<head Episteme/
-├── index.html
-├── googlec5fa8b3d17cdf4d4.html
-├── style.css
-└── script.js>
+<head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#10110f" name="theme-color"/>
