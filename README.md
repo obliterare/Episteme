@@ -1,8 +1,4 @@
-Episteme/
-├── index.html
-├── googlec5fa8b3d17cdf4d4.html
-├── style.css
-└── script.js
+
 
 <html lang="pt-BR">
 <head>
